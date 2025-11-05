@@ -1,0 +1,14 @@
+{% extends 'base.html.twig' %}
+
+{% block title 'Nouvelle propriété' %}
+
+{% block body %}
+    <h2>Créer une propriété</h2>
+
+    {{ form_start(form) }}
+        {{ form_rest(form) }}
+
+        <input type="submit" class="btn btn-primary" value="Créer la propriété" />
+    {{ form_end(form) }}
+{% endblock %}
+
